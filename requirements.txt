@@ -22,12 +22,12 @@ scikit-learn==1.9.1
 
 # Machine Learning Libraries:
 tensorflow==2.21.0
-keras==3.15.1
+keras==3.16.0
 
 
 # Natural Language Processing Librariesnltk==3.10.3
 spacy==3.8.18
-keras==3.15.1
+keras==3.16.0
 tensorflow==2.21.0
 
 
