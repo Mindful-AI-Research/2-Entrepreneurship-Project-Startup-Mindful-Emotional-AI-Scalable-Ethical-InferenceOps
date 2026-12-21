@@ -18,7 +18,7 @@ seaborn==0.13.2
 
 # Data Analysis Libraries:
 scipy==1.18.1
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 
 # Machine Learning Libraries:
 tensorflow==2.22.0
