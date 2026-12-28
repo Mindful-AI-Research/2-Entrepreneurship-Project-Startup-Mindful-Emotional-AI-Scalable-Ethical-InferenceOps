@@ -2,8 +2,8 @@
 
 # Framework Web Application:
 
-streamlit==1.68.0
-streamlit==1.68.0
+streamlit==1.69.0
+streamlit==1.69.0
 Django==6.1.4
 
 
